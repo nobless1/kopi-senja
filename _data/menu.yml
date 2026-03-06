@@ -1,0 +1,17 @@
+- nama: "Velvet Latte"
+  deskripsi: "Tekstur lembut susu dengan espresso arabika yang manis alami."
+  harga: "Rp 35.000"
+  icon: "cup"
+  delay: 100
+
+- nama: "Midnight Black"
+  deskripsi: "Double shot espresso dengan notes cokelat gelap dan rempah."
+  harga: "Rp 28.000"
+  icon: "bolt"
+  delay: 200
+
+- nama: "Cold Brew Honey"
+  deskripsi: "Kopi seduh dingin selama 12 jam dengan sentuhan madu hutan."
+  harga: "Rp 32.000"
+  icon: "stars"
+  delay: 300

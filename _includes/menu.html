@@ -1,0 +1,27 @@
+<section id="menu" class="py-24 bg-stone-50">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-16" data-aos="fade-up">
+      <h2 class="text-4xl font-bold text-stone-900 mb-4">Signature Blend</h2>
+      <div class="w-20 h-1 bg-amber-600 mx-auto"></div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      {% for item in site.data.menu %}
+      <div class="group bg-white p-8 rounded-3xl shadow-sm hover:shadow-2xl transition-all duration-500 border border-stone-100" data-aos="fade-up" data-aos-delay="{{ item.delay }}">
+        <div class="w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:rotate-12 transition-transform {% if item.icon == 'bolt' %} bg-stone-900 {% else %} bg-amber-100 {% endif %}">
+          {% if item.icon == 'cup' %}
+            <svg class="w-8 h-8 text-amber-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 8h1a4 4 0 010 8h-1M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"></path></svg>
+          {% elsif item.icon == 'bolt' %}
+            <svg class="w-8 h-8 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+          {% else %}
+            <svg class="w-8 h-8 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+          {% endif %}
+        </div>
+        <h3 class="text-xl font-bold mb-3">{{ item.nama }}</h3>
+        <p class="text-stone-500 mb-6 text-sm">{{ item.deskripsi }}</p>
+        <span class="text-amber-600 font-bold">{{ item.harga }}</span>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
